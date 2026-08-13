@@ -1,0 +1,97 @@
+{
+  "info": {
+    "_postman_id": "c0b02866-323d-4b8b-b3f2-b676725050ef",
+    "name": "Guess - Algolia Product Search",
+    "description": "Requests reverse-engineered from guess.eu category pages by capture.js / analyze.js. Confirms the Algolia index production__products__en_GB is the real endpoint powering the product grid, independent of the browser/site (public search-only API key - safe to call directly, no referer required). Locale note: en_GB bundles English copy with GBP pricing — Guess has no English+EUR combination; swap algoliaIndex to production__products__de_DE for German/EUR.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "algoliaAppId", "value": "YML5RK21LG", "type": "string" },
+    { "key": "algoliaApiKey", "value": "769a17c8b936f70b64ab0c62f3fdf12e", "type": "string" },
+    { "key": "algoliaIndex", "value": "production__products__en_GB", "type": "string" }
+  ],
+  "item": [
+    {
+      "id": "4102c7e5-b3ec-4e42-8a45-83d325a09fde",
+      "name": "Men - New In",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/x-www-form-urlencoded" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"requests\":[{\"indexName\":\"{{algoliaIndex}}\",\"params\":\"facetFilters=%5B%5B%22categories.id%3AGuess-Men-NewIn%234d9bbf42-0196-4cd4-96a9-160f6e9c4f15%22%5D%5D&hitsPerPage=24&page=0\"}]}"
+        },
+        "url": "https://{{algoliaAppId}}-dsn.algolia.net/1/indexes/*/queries?x-algolia-api-key={{algoliaApiKey}}&x-algolia-application-id={{algoliaAppId}}"
+      },
+      "response": [],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', function () { pm.response.to.have.status(200); });",
+              "",
+              "var json = pm.response.json();",
+              "var hits = (json.results && json.results[0] && json.results[0].hits) || [];",
+              "",
+              "pm.test('response contains product hits', function () {",
+              "  pm.expect(hits.length).to.be.above(0);",
+              "});",
+              "",
+              "pm.test('hits look like products (sku/name present)', function () {",
+              "  pm.expect(hits[0]).to.have.property('baseProductID');",
+              "  pm.expect(hits[0]).to.have.property('name');",
+              "});",
+              "",
+              "console.log('Men - New In: ' + hits.length + ' hits, first = ' + (hits[0] && hits[0].name));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "6b17c7d1-42ae-4fce-90cf-10ab3da0a60b",
+      "name": "Women - New In",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/x-www-form-urlencoded" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"requests\":[{\"indexName\":\"{{algoliaIndex}}\",\"params\":\"facetFilters=%5B%5B%22categories.id%3AGuess-Women-NewIn%23fe86deba-91f3-477b-b7e1-68570aa5cd32%22%5D%5D&hitsPerPage=24&page=0\"}]}"
+        },
+        "url": "https://{{algoliaAppId}}-dsn.algolia.net/1/indexes/*/queries?x-algolia-api-key={{algoliaApiKey}}&x-algolia-application-id={{algoliaAppId}}"
+      },
+      "response": [],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', function () { pm.response.to.have.status(200); });",
+              "",
+              "var json = pm.response.json();",
+              "var hits = (json.results && json.results[0] && json.results[0].hits) || [];",
+              "",
+              "pm.test('response contains product hits', function () {",
+              "  pm.expect(hits.length).to.be.above(0);",
+              "});",
+              "",
+              "pm.test('hits look like products (sku/name present)', function () {",
+              "  pm.expect(hits[0]).to.have.property('baseProductID');",
+              "  pm.expect(hits[0]).to.have.property('name');",
+              "});",
+              "",
+              "console.log('Women - New In: ' + hits.length + ' hits, first = ' + (hits[0] && hits[0].name));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

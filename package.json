@@ -1,0 +1,13 @@
+{
+  "name": "api-finder",
+  "version": "1.0.0",
+  "description": "Capture network traffic from a page and identify the API endpoint powering its product data",
+  "type": "module",
+  "scripts": {
+    "capture": "node capture.js",
+    "analyze": "node analyze.js"
+  },
+  "dependencies": {
+    "playwright": "^1.47.0"
+  }
+}
