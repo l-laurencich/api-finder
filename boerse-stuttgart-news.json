@@ -1,0 +1,114 @@
+{
+  "sourceUrl": "https://www.boerse-stuttgart.de/de-de/anlegerclub/news/",
+  "capturedAt": "2026-08-27T14:14:05.798Z",
+  "requestCount": 6,
+  "entries": [
+    {
+      "url": "https://www.boerse-stuttgart.de/api/identity/info?counter=0",
+      "method": "GET",
+      "status": 200,
+      "resourceType": "fetch",
+      "requestHeaders": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://www.boerse-stuttgart.de/de-de/anlegerclub/news/",
+        "x-correlation-id": "803d60e9-e630-4d03-8f1c-46bb7d59198b",
+        "accept-language": "de-de",
+        "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"HeadlessChrome\";v=\"151\", \"Chromium\";v=\"151\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+        "accept": "application/json"
+      },
+      "requestPostData": null,
+      "contentType": "application/json; charset=utf-8",
+      "bodySnippet": "{\n  \"isAuthenticated\": false\n}",
+      "bodyParsed": true
+    },
+    {
+      "url": "https://cloud.ccm19.de/widget?apiKey=8926cbf8e6dd4a583a035111464cd2ebd01f17c64b23cd74&domain=681882d1aabb3e1fdb07cbb2&gen=2&theme=681882d1aabb3e1fdb07cc1c&lang=de_DE&v=1787834263",
+      "method": "GET",
+      "status": 200,
+      "resourceType": "xhr",
+      "requestHeaders": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://www.boerse-stuttgart.de/de-de/anlegerclub/news/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+        "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"HeadlessChrome\";v=\"151\", \"Chromium\";v=\"151\"",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "requestPostData": null,
+      "contentType": "text/html; charset=utf-8; fragment=yes",
+      "bodySnippet": "<div id=\"ccm-widget\"\n\t class=\"ccm-modal ccm-widget instapaper_ignore ccm--is-blocking ccm--alignment--center\"\n\t role=\"dialog\" lang=\"de-DE\"\n\t aria-labelledby=\"ccm-widget--title\"\n\t hidden=\"\" aria-modal=\"true\"data-nosnippet=\"\">\n\t<div class=\"ccm-modal-inner\">\n\t\t\t\t<div class=\"ccm-modal--header\">\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<div class=\"ccm-widget--language-switch\">\n\t\t\t\t\t<label for=\"ccm-widget--language-select\" id=\"ccm-widget--language-select-label\" title=\"Sprache auswählen\">\n\t\t\t\t\t\t<img src='data:image/svg+xml,<svg version=\"1.1\" viewBox=\"0 0 580 580\" width=\"32\" height=\"32\" fill=\"%233c3c3c\" xmlns=\"http://www.w3.org/2000/svg\"><title xml:lang=\"en\">Language Selection Icon</title><polygon points=\"366,486 395,535 411,490\" /><path d=\"m 191,201 c -1,0 -2,1 -3,1 -6,2 -12,3 -17,5 -4,1 -7,2 -10,2 0,1 -1,1 -2,1 -2,0 -5,-1 -8,-2 -1,0 -1,0 -2,0 -2,0 -3,0 -3,1 -2,2 -1,3 -1,5 1,3 2,6 3,9 1,2 3,4 5,5 4,4 9,7 14,6 6,0 11,0 16,-2 4,-2 8,-4 11,-6 2,-2 4,-4 5,-7 2,-2 3,-5 2,-8 0,-2 0,-4 -1,-6 -2,-2 -4,-4 -7,-4 0,0 -1,0 -2,0 z\" /><path d=\"m 229,223 c -2,0 -4,1 -7,2 -2,1 -5,2 -7,3 -6,2 -11,5 -16,8 -2,1 -4,2 -7,3 -6,1 -12,4 -18,6 -3,1 -6,2 -9,3 -10,3 -19,6 -29,9 -5,1 -10,1 -15,2 -1,1 -2,1 -2,1 0,4 1,7 3,10 2,4 5,8 9,9 3,1 6,1 9,0 3,0 5,0 7,-1 3,0 6,-2 9,-4 1,-1 2,-3 2,-5 7,-3 15,-5 22,-7 7,-2 13,-5 20,-7 -6,12 -12,24 -18,36 -2,3 -4,6 -5,9 -5,8 -11,16 -16,24 -7,10 -15,20 -22,30 -2,2 -4,3 -5,5 -3,5 -7,9 -10,13 -4,5 -9,10 -14,15 -1,1 -3,3 -4,4 6,0 12,0 18,-2 2,0 4,0 5,-2 6,-4 10,-9 14,-13 7,-7 13,-14 19,-21 11,-14 20,-27 30,-42 6,5 12,10 18,15 2,1 3,2 5,3 6,3 12,6 18,9 3,1 5,2 7,4 4,1 7,3 11,3 2,1 4,0 5,-1 2,-3 1,-5 1,-8 -1,-3 -2,-7 -3,-10 -1,-2 -2,-3 -4,-3 -11,-5 -23,-10 -34,-15 -3,-1 -5,-3 -8,-4 -3,-1 -6,-2 -9,-4 6,-9 12,-18 17,-28 1,-3 2,-5 4,-7 4,-9 9,-18 13,-27 0,-1 0,-2 0,-3 1,-3 1,-7 0,-10 -1,-1 -2,-2 -4,-2 z\" /><path d=\"m 462,32.8 c -3,0.7 -6,1.8 -9,2.7 -21,6.8 -42,13.9 -63,21 -7,2.4 -14,4.9 -21,7.4 -18,6 -36,12.4 -55,18.7 -10,3.6 -20,7.2 -30,10.7 -2,0.2 -3,0.9 -5,0.9 C 227,75.8 175,57.5 122,39.1 c -2,-0.7 -5,1.2 -5,3.8 0,35 0,70.1 0,105.1 -12,4 -24.1,8 -36,12 -1.6,1 -3.2,2 -4.7,2 -2.5,0 -4.6,2 -6.4,3 -1.7,1 -2,3 -1.9,5 0,103 0,205 0,308 0.7,2 2.5,4 5,5 1.3,0 2.7,0 3.9,0 9.9,-3 19.6,-6 29.1,-10 41,-13 81,-26 121,-40 20,-6 39,-13 58,-20 1,0 3,-1 4,-1 8,3 15,5 23,8 65,20 130,41 195,61 1,1 4,1 4,-1 1,-1 1,-3 1,-5 0,-100 0,-201 0,-301 0,-2 -1,-3 -2,-4 -13,-4 -27,-8 -40,-12 0,-39 0,-78.5 0,-117.6 0,-2.8 -1,-5.7 -4,-6.8 -1,-0.7 -3,-0.9 -4,-0.8 z M 455,154 C 403,137 351,121 298,104 351,86.4 403,68.6 455,50.7 455,85 455,119 455,154 Z M 278,400 c -65,22 -130,44 -195,65 0,-96 0,-193 0,-289 65,-22 130,-43 195,-65 0,96 0,193 0,289 z M 412,201 c 17,61 34,121 51,182 -8,-2 -16,-5 -24,-7 -4,-13 -8,-26 -11,-38 -21,-7 -42,-14 -63,-20 -4,10 -9,21 -13,32 -9,-3 -18,-5 -26,-8 20,-50 41,-100 61,-149 9,2 17,5 25,8 z\" /><polygon points=\"377,292 417,304 399,240\" /><path d=\"m 161,493 c -5,0 -8,3 -9,7 -1,3 0,7 2,9 2,1 3,2 5,3 20,13 43,23 66,28 21,5 43,7 65,6 15,0 30,-3 45,-8 14,-4 29,-9 43,-16 4,-1 7,-4 11,-6 3,-1 5,-2 8,-4 3,-1 6,-3 7,-7 1,-3 1,-6 -2,-9 -2,-3 -6,-4 -10,-3 -4,1 -7,4 -10,6 -3,1 -5,3 -7,4 -6,3 -12,6 -19,9 -8,3 -18,6 -27,9 -12,3 -24,5 -36,6 -3,0 -6,1 -9,1 -12,0 -25,0 -37,-2 -3,-1 -7,-2 -10,-2 -2,-1 -3,-1 -5,-2 -5,-1 -11,-3 -16,-4 -1,-1 -3,-1 -4,-2 -7,-2 -15,-6 -22,-9 -4,-2 -8,-3 -11,-5 -3,-1 -5,-3 -7,-4 -1,-1 -2,-1 -3,-2 -2,-2 -5,-3 -8,-3 z\" /></svg>' alt=\"Sprache auswählen\" />\n\t\t\t\t\t</label>\n\t\t\t\t\t<select id=\"ccm-widget--language-select\" class=\"ccm-widget--language-select\" aria-labelledby=\"ccm-widget--language-select-label\" aria-description=\"Wählen Sie eine Sprache, um die Sprache dieses Banners zu ändern. Die Änderung wird sofort nach Auswahl der Sprache wirksam.\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t<option value=\"de_DE\" selected=\"selected\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tDeutsch\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</option>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<option value=\"en_US\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tEnglisch (English)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</option>\n\t\t\t\t\t\t\t\t\t\t\t</select>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t<div class=\"ccm-modal--body\">\n\t\t\t\t\t\t<div class=\"ccm-widget--text cover-scrollbar\">\n\t\t\t\t\t<div class=\"ccm-inner-overflow\" role=\"document\" tabindex=\"0\" aria-labelledby=\"ccm-widget--title\">\n\t\t\t\t\t\t<div class=\"ccm-widget--title ccm--h1\"\n\t\t\t\t\t\t\t id=\"ccm-widget--title\">Wir nutzen Cookies und andere Technologien.</div>\n\t\t\t\t\t\t<div class=\"ccm-widget--introduction\">\n\t\t\t\t\t\t\t<div class=\"ccm--p\">Diese Website nutzt Cookies und vergleichbare Funktionen zur Verarbeitung von Endgeräteinformationen und personenbezogenen Daten. Die Verarbeitung dient der Einbindung von Inhalten, externen Diensten und Elementen Dritter, der statistischen Analyse/Messung, der personalisierten Werbung sowie der Einbindung sozialer Medien. Je nach Funktion werden dabei Daten an Dritte weitergegeben und an Dritte in Ländern, in denen kein angemessenes Datenschutzniveau vorliegt und von diesen verarbeitet wird, z. B. die USA. Ihre Einwilligung ist stets freiwillig, für die Nutzung unserer Website nicht erforderlich und kann jederzeit auf unserer Seite abgelehnt oder widerrufen werden.\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<div class=\"ccm-widget--buttons\" role=\"group\">\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<button type=\"button\" class=\"button ccm--save-settings ccm--button-primary\"\n\t\t\t\t\t\t\tdata-full-consent=\"true\">Alles akzeptieren</button>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<button type=\"button\" class=\"button ccm--decline-cookies\">Ablehnen</button>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<button type=\"button\" data-ccm-modal=\"ccm-control-panel\" aria-haspopup=\"dialog\">Einstellungen</button>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"ccm-modal--footer\" role=\"group\">\n\t\t\t<div class=\"ccm-link-container\">\n\t\t\t\t<a href=\"https://www.boerse-stuttgart.de/de-de/legal/impressum/\"  \t\t\t\t   >Impressum</a>\n\t\t\t\t<a href=\"https://www.boerse-stuttgart.de/de-de/legal/allgemeiner-datenschutzhinweis/\"  \t\t\t\t   >Datenschutzhinweis</a>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"ccm-powered-by\" role=\"none\">\n\t\t\t\t\t\t<a href=\"https://www.ccm19.de/\" rel=\"sponsored noopener\" target=\"_blank\" title=\"Cookie Consent Tool / Cookie Consent Manager\" lang=\"en\">\n\t\t\t\t\t\t\tMade &amp; Hosted in Germany by CCM19\n\t\t\t\t\t\t</a>\n\t\t\t\t\t </div>\n\t\t\t\t\t\t\t\t\t</div>\n\t</div>\n</div>\n\n\n\n\n<div id=\"ccm-control-panel\" class=\"ccm-modal ccm--is-blocking ccm-control-panel\" aria-modal=\"true\"\n\t role=\"dialog\" lang=\"de-DE\"\n\t hidden=\"\" aria-labelledby=\"ccm-control-panel--title\" data-nosnippet=\"\">\n\t<div class=\"ccm-modal-inner\">\n\t\t<div class=\"ccm-modal--header\">\n\t\t\t<div class=\"ccm-modal--title ccm--h1\" id=\"ccm-control-panel--title\">Bitte wählen Sie zuzulassende Richtlinien aus</div>\n\t\t\t\t\t</div>\n\t\t<div class=\"ccm-modal--body\" aria-describedby=\"ccm-control-panel--title\">\n\t\t\t\t\t\t\t<div class=\"ccm--action-buttons ccm--reopen-only\">\n\t\t\t\t\t<button type=\"button\" class=\"button ccm--decline-cookies ccm--small ccm--reopen-only\">\n\t\t\t\t\t\tAlles widerrufen\n\t\t\t\t\t</button>\n\t\t\t\t\t<div class=\"ccm--spacer-1\"></div>\n\t\t\t\t</div>\n\t\t\t\n\t\t\t<div class=\"ccm-control-panel--purposes\" role=\"list\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"ccm-control-panel--purpose mandatory\" role=\"listitem\" aria-labelledby=\"ccm-control-panel--name--p-41ba25c\">\n\t\t\t\t\t\t<input type=\"checkbox\" id=\"ccm-purpose-41ba25c\"\n\t\t\t\t\t\t\t   class=\"ccm-checkbox-type--checkbox ccm-checkbox-align--right\"\n\t\t\t\t\t\t\t   data-purpose=\"41ba25c\"\n\t\t\t\t\t\t\t   data-purpose-mandatory=\"true\" aria-describedby=\"ccm-control-panel--shortdesc--p-41ba25c\" checked disabled>\n\t\t\t\t\t\t<label for=\"ccm-purpose-41ba25c\"\n\t\t\t\t\t\t\t   data-l10n-active=\"Aktiv\" data-l10n-inactive=\"Inaktiv\"\n\t\t\t\t\t\t\t   data-l10n-partial=\"Teilweise\">\n\t\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\t\t<span id=\"ccm-control-panel--name--p-41ba25c\">Technisch notwendig</span>\n\t\t\t\t\t\t\t\t(3)\n\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t</label>\n\t\t\t\t\t\t<button type=\"button\" class=\"ccm-info-button\" data-ccm-modal=\"ccm-details\" aria-haspopup=\"dialog\"\n\t\t\t\t\t\t\t\tdata-jump-to=\"ccm-purpose-details-41ba25c\" title=\"Details zu „Technisch notwendig“\">?</button>\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"ccm-control-panel--purpose--description\" id=\"ccm-control-panel--shortdesc--p-41ba25c\">\n\t\t\t\t\t\t\t\tHier sind alle technisch notwendigen Elemente zu finden, die für den Betrieb der Website notwendig sind oder für die der Betreiber ein berechtigtes Interesse nach Art. 6 Abs. 1 DSGVO hat.\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"ccm-control-panel--purpose\" role=\"listitem\" aria-labelledby=\"ccm-control-panel--name--p-a717ff5\">\n\t\t\t\t\t\t<input type=\"checkbox\" id=\"ccm-purpose-a717ff5\"\n\t\t\t\t\t\t\t   class=\"ccm-checkbox-type--checkbox ccm-checkbox-align--right\"\n\t\t\t\t\t\t\t   data-purpose=\"a717ff5\"\n\t\t\t\t\t\t\t   data-purpose-mandatory=\"false\" aria-describedby=\"ccm-control-panel--shortdesc--p-a717ff5\">\n\t\t\t\t\t\t<label for=\"ccm-purpose-a717ff5\"\n\t\t\t\t\t\t\t   data-l10n-active=\"Aktiv\" data-l10n-inactive=\"Inaktiv\"\n\t\t\t\t\t\t\t   data-l10n-partial=\"Teilweise\">\n\t\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\t\t<span id=\"ccm-control-panel--name--p-a717ff5\">Analyse / Statistiken</span>\n\t\t\t\t\t\t\t\t(11)\n\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t</label>\n\t\t\t\t\t\t<button type=\"button\" class=\"ccm-info-button\" data-ccm-modal=\"ccm-details\" aria-haspopup=\"dialog\"\n\t\t\t\t\t\t\t\tdata-jump-to=\"ccm-purpose-details-a717ff5\" title=\"Details zu „Analyse / Statistiken“\">?</button>\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"ccm-control-panel--purpose--description\" id=\"ccm-control-panel--shortdesc--p-a717ff5\">\n\t\t\t\t\t\t\t\tEs werden Daten wie die Anzahl der Besucher und Seitenaufrufe erfasst und anonym gespeichert.\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"ccm-control-panel--purpose\" role=\"listitem\" aria-labelledby=\"ccm-control-panel--name--p-cdcbd7c\">\n\t\t\t\t\t\t<input type=\"checkbox\" id=\"ccm-purpose-cdcbd7c\"\n\t\t\t\t\t\t\t   class=\"ccm-checkbox-type--checkbox ccm-checkbox-align--right\"\n\t\t\t\t\t\t\t   data-purpose=\"cdcbd7c\"\n\t\t\t\t\t\t\t   data-purpose-mandatory=\"false\" aria-describedby=\"ccm-control-panel--shortdesc--p-cdcbd7c\">\n\t\t\t\t\t\t<label for=\"ccm-purpose-cdcbd7c\"\n\t\t\t\t\t\t\t   data-l10n-active=\"Aktiv\" data-l10n-inactive=\"Inaktiv\"\n\t\t\t\t\t\t\t   data-l10n-partial=\"Teilweise\">\n\t\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\t\t<span id=\"ccm-control-panel--name--p-cdcbd7c\">Anzeigen / Ads</span>\n\t\t\t\t\t\t\t\t(2)\n\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t</label>\n\t\t\t\t\t\t<button type=\"button\" class=\"ccm-info-button\" data-ccm-modal=\"ccm-details\" aria-haspopup=\"dialog\"\n\t\t\t\t\t\t\t\tdata-jump-to=\"ccm-purpose-details-cdcbd7c\" title=\"Details zu „Anzeigen / Ads“\">?</button>\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"ccm-control-panel--purpose--description\" id=\"ccm-control-panel--shortdesc--p-cdcbd7c\">\n\t\t\t\t\t\t\t\tEs werden Werbedienste von Drittanbietern genutzt. Wenn Sie hier zustimmen, werden personenbezogene Daten an diese Anbieter übertragen.\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"ccm-control-panel--purpose\" role=\"listitem\" aria-labelledby=\"ccm-control-panel--name--p-6cd2721\">\n\t\t\t\t\t\t<input type=\"checkbox\" id=\"ccm-purpose-6cd2721\"\n\t\t\t\t\t\t\t   class=\"ccm-checkbox-type--checkbox ccm-checkbox-align--right\"\n\t\t\t\t\t\t\t   data-purpose=\"6cd2721\"\n\t\t\t\t\t\t\t   data-purpose-mandatory=\"false\" aria-describedby=\"ccm-control-panel--shortdesc--p-6cd2721\">\n\t\t\t\t\t\t<label for=\"ccm-purpose-6cd2721\"\n\t\t\t\t\t\t\t   data-l10n-active=\"Aktiv\" data-l10n-inactive=\"Inaktiv\"\n\t\t\t\t\t\t\t   data-l10n-partial=\"Teilweise\">\n\t\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\t\t<span id=\"ccm-control-panel--name--p-6cd2721\">Social Media</span>\n\t\t\t\t\t\t\t\t(1)\n\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t</label>\n\t\t\t\t\t\t<button type=\"button\" class=\"ccm-info-button\" data-ccm-modal=\"ccm-details\" aria-haspopup=\"dialog\"\n\t\t\t\t\t\t\t\tdata-jump-to=\"ccm-purpose-details-6cd2721\" title=\"Details zu „Social Media“\">?</button>\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"ccm-control-panel--purpose--description\" id=\"ccm-control-panel--shortdesc--p-6cd2721\">\n\t\t\t\t\t\t\t\tHier werden alle Social-Media-Kanäle aufgelistet, die die Website verwendet.\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"ccm-control-panel--purpose\" role=\"listitem\" aria-labelledby=\"ccm-control-panel--name--p-15c61c3\">\n\t\t\t\t\t\t<input type=\"checkbox\" id=\"ccm-purpose-15c61c3\"\n\t\t\t\t\t\t\t   class=\"ccm-checkbox-type--checkbox ccm-checkbox-align--right\"\n\t\t\t\t\t\t\t   data-purpose=\"15c61c3\"\n\t\t\t\t\t\t\t   data-purpose-mandatory=\"false\" aria-describedby=\"ccm-control-panel--shortdesc--p-15c61c3\">\n\t\t\t\t\t\t<label for=\"ccm-purpose-15c61c3\"\n\t\t\t\t\t\t\t   data-l10n-active=\"Aktiv\" data-l10n-inactive=\"Inaktiv\"\n\t\t\t\t\t\t\t   data-l10n-partial=\"Teilweise\">\n\t\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\t\t<span id=\"ccm-control-panel--name--p-15c61c3\">Sonstiges</span>\n\t\t\t\t\t\t\t\t(1)\n\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t</label>\n\t\t\t\t\t\t<button type=\"button\" class=\"ccm-info-button\" data-ccm-modal=\"ccm-details\" aria-haspopup=\"dialog\"\n\t\t\t\t\t\t\t\tdata-jump-to=\"ccm-purpose-details-15c61c3\" title=\"Details zu „Sonstiges“\">?</button>\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"ccm-control-panel--purpose--description\" id=\"ccm-control-panel--shortdesc--p-15c61c3\">\n\t\t\t\t\t\t\t\tHier sind sonstige Skripte und Cookies zu finden, die in keine der anderen Kategorien passen.\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"ccm-modal--footer\" role=\"group\">\n\t\t\t<button type=\"button\"\n\t\t\t   class=\"button ccm-modal--close\">Abbrechen</button>\n\t\t\t<button type=\"button\" class=\"ccm--save-settings ccm--button-primary\">Speichern</button>\n\t\t\t\t\t\t\t<button type=\"button\" class=\"ccm--save-settings\"\n\t\t\t\t\t\tdata-full-consent=\"true\">Alle akzeptieren</button>\n\t\t\t\n\t\t</div>\n\t\t\t</div>\n</div>\n\n",
+      "bodyParsed": false
+    },
+    {
+      "url": "https://cloud.ccm19.de/statistics/call?apiKey=8926cbf8e6dd4a583a035111464cd2ebd01f17c64b23cd74&domain=681882d1aabb3e1fdb07cbb2",
+      "method": "POST",
+      "status": 204,
+      "resourceType": "xhr",
+      "requestHeaders": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://www.boerse-stuttgart.de/de-de/anlegerclub/news/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+        "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"HeadlessChrome\";v=\"151\", \"Chromium\";v=\"151\"",
+        "content-type": "application/x-www-form-urlencoded",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "requestPostData": null,
+      "contentType": null,
+      "bodySnippet": "",
+      "bodyParsed": false
+    },
+    {
+      "url": "https://www.boerse-stuttgart.de/api/mdg/settings",
+      "method": "GET",
+      "status": 200,
+      "resourceType": "fetch",
+      "requestHeaders": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://www.boerse-stuttgart.de/de-de/anlegerclub/news/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+        "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"HeadlessChrome\";v=\"151\", \"Chromium\";v=\"151\"",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "requestPostData": null,
+      "contentType": "application/json; charset=utf-8",
+      "bodySnippet": "{\n  \"logLevel\": \"SILENT\"\n}",
+      "bodyParsed": true
+    },
+    {
+      "url": "https://cloud.ccm19.de/statistics/consent?apiKey=8926cbf8e6dd4a583a035111464cd2ebd01f17c64b23cd74&domain=681882d1aabb3e1fdb07cbb2&gen=2&theme=681882d1aabb3e1fdb07cc1c",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "requestHeaders": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://www.boerse-stuttgart.de/de-de/anlegerclub/news/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+        "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"HeadlessChrome\";v=\"151\", \"Chromium\";v=\"151\"",
+        "content-type": "application/json",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "requestPostData": "{\"ucid\":\"dcc584af127c0b77\",\"lang\":\"de_DE\",\"clientUserAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36\",\"clientOs\":\"MacIntel\",\"clientLang\":\"en-US\",\"actualUrl\":\"https://www.boerse-stuttgart.de/de-de/anlegerclub/news/\",\"actualRef\":\"\",\"actualOpened\":1}",
+      "contentType": "application/json",
+      "bodySnippet": "{\"success\":true}",
+      "bodyParsed": true
+    },
+    {
+      "url": "https://www.boerse-stuttgart.de/_nuxt/builds/meta/4e44a31b-82e0-466d-87c3-69e48c9f64c1.json",
+      "method": "GET",
+      "status": 200,
+      "resourceType": "fetch",
+      "requestHeaders": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "referer": "https://www.boerse-stuttgart.de/de-de/anlegerclub/news/",
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+        "sec-ch-ua": "\"Not=A?Brand\";v=\"99\", \"HeadlessChrome\";v=\"151\", \"Chromium\";v=\"151\"",
+        "sec-ch-ua-mobile": "?0"
+      },
+      "requestPostData": null,
+      "contentType": "application/json",
+      "bodySnippet": "{\"id\":\"4e44a31b-82e0-466d-87c3-69e48c9f64c1\",\"timestamp\":1787561765851,\"prerendered\":[]}",
+      "bodyParsed": true
+    }
+  ]
+}
